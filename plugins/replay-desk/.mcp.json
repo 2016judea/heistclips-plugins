@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "replaydesk": { "type": "http", "url": "https://replaydesk.heistclips.com/mcp" }
+  }
+}

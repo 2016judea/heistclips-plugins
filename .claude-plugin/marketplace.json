@@ -1,7 +1,13 @@
 {
   "name": "heistclips",
-  "owner": { "name": "heistclips", "email": "aidan@brickandmortar.dev" },
-  "metadata": { "description": "Clipping plugins for Claude on the heistclips engine.", "version": "1.0.0" },
+  "owner": {
+    "name": "heistclips",
+    "email": "aidan@brickandmortar.dev"
+  },
+  "metadata": {
+    "description": "Clipping plugins for Claude on the heistclips engine.",
+    "version": "1.0.0"
+  },
   "plugins": [
     {
       "name": "heistclips",
@@ -10,6 +16,14 @@
       "source": "./plugins/heistclips",
       "category": "productivity",
       "homepage": "https://heistclips.com"
+    },
+    {
+      "name": "replay-desk",
+      "description": "Find the plays worth posting in any game or highlights video and cut them into 9:16 clips that follow the action, plus top-plays countdown reels.",
+      "version": "1.0.0",
+      "source": "./plugins/replay-desk",
+      "category": "productivity",
+      "homepage": "https://replaydesk.heistclips.com"
     }
   ]
 }
