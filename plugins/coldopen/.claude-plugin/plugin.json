@@ -1,8 +1,8 @@
 {
   "name": "coldopen",
   "displayName": "Cold Open",
-  "version": "1.0.0",
-  "description": "Find a movie or TV scene by description or quote in a trailer, clip or your own file, and cut it 9:16 on the film's own shots, with the letterbox bars gone. Montages too.",
+  "version": "1.0.1",
+  "description": "Find a movie or TV scene by description or quote in a trailer, clip or file you have the right to use, and cut it 9:16 on the film's own shots, with the letterbox bars gone. Montages too.",
   "author": {
     "name": "Cold Open",
     "email": "aidan@brickandmortar.dev"

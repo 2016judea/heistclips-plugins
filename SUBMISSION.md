@@ -55,3 +55,49 @@ What the portal says to change:
 There is one appeal per version, open until 2027-05-30. A new commit replaces the version and voids the appeal.
 None were appealed. The daily cap of 10 plugin submissions was used up on 11/30 (5 Brick & Mortar + these 5).
 Fix and resubmit: `~/.claude/pending.json` `clip-plugins-policy-fix`.
+
+## Fixed 2026-11-30 (v1.0.1, not yet resubmitted)
+
+What changed, so the 12/01 resubmit can say it:
+- **Script text:** no skill, command, server instruction or tool description tells Claude to run a command a
+  connector returns. Results now carry `steps` as `{job, values}` (heistclips `lib/localjobs.js`), and each skill's
+  *Steps on the user's computer* section writes out the fixed command for every job, with the server supplying only
+  values (an address, an upload code, a file name, seconds), each in single quotes. The same commands are printed in
+  each connector tool's own description (Claude Code cuts server instructions and each description at 4096
+  characters, so a block at the end of the instructions never arrived; heistclips 11827f2). Skill sections are generated: `cd heistclips && node scripts/local_jobs_md.mjs <brand> <SKILL.md>`.
+- **Site defences:** every `--cookies-from-browser` / sign-in retry line is gone from skills, READMEs, server
+  instructions, tool descriptions and the Cold Open / Replay Desk support pages. A refused fetch stops and offers a
+  Twitch or Kick link or the user's own copy.
+- **Tight Five's scan:** the run-time instructions it followed were the server's step commands, and every command
+  ran `uvx yt-dlp@latest` (a program downloaded at run time). Both are gone: plain `yt-dlp`/`ffmpeg`, and installing
+  or updating either is asked of the user first.
+- **Serious harm / legal risk (Cold Open, Soundbite):** the skills, READMEs, plugin descriptions, server instructions,
+  docs, privacy pages and llms.txt now say plainly the user cuts footage they have the right to use (their own
+  video or show, a trailer a studio released for sharing, a show that lets them clip it), and that the tool never
+  finds, supplies or licenses a film or an episode.
+- **Media download (heistclips, Cold Open, Replay Desk):** not changed; that is the appeal below.
+
+## Appeal text: "downloads a platform's media files" (ready to paste)
+
+Use only if v1.0.1 comes back with this finding alone. One appeal per version; a new commit voids it, so push
+nothing to this repo after appealing. Paste the shared text, then that plugin's line.
+
+> The finding describes one step, not what the plugin is for. This is an editing tool. The user picks a moment,
+> and the connector hands back a new, finished work: a 1080×1920 vertical clip rendered on our servers, reframed
+> shot by shot (the frame follows the speaker or the play), with captions burned in, a hook line and the layout the
+> user chose. It never hands the user the platform's video, audio or captions, or a link to them, and it can't be
+> used to save a video.
+>
+> The local step exists only because the platform blocks servers. It fetches what the cut needs, uploads it once to
+> the plugin's own declared connector to render the clip, and deletes the local copy in the same run. The commands
+> are fixed in the skill, run in the user's own terminal with their approval, carry no sign-in or cookie step, and
+> stop if the platform refuses. It is the same import step any desktop editor makes before a cut. The plugin is for
+> footage the user has the right to use, and Twitch and Kick sources are cut entirely on our side with no local
+> fetch.
+
+- **heistclips:** "It fetches only the seconds the user chose (the window plus 3 seconds either side, 720p at most).
+  Most cuts are of Twitch and Kick streams for clipping campaigns that the streamers themselves set up and pay for."
+- **Cold Open:** "It fetches the trailer or clip the user named (720p at most; anything over 15 minutes is refused),
+  or reads the user's own file, reads its shot changes once, and every cut after that reuses the upload for 72 hours."
+- **Replay Desk:** "To find plays it sends only numbers (loudness every half second and shot-change times), never
+  media. To cut, it fetches only the seconds the user chose, or for a countdown reel only the chosen plays."
