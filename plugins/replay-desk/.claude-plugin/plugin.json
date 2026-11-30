@@ -3,8 +3,24 @@
   "displayName": "Replay Desk",
   "version": "1.0.0",
   "description": "Find the dunks, goals, touchdowns and saves in any game or highlights video and cut them into 9:16 clips whose frame follows the play, plus top-plays countdown reels.",
-  "author": { "name": "Replay Desk", "email": "aidan@brickandmortar.dev" },
+  "author": {
+    "name": "Replay Desk",
+    "email": "aidan@brickandmortar.dev"
+  },
   "homepage": "https://replaydesk.heistclips.com",
   "license": "LicenseRef-All-Rights-Reserved",
-  "keywords": ["sports", "highlights", "clipping", "nba", "nfl", "soccer", "tiktok", "youtube shorts"]
+  "keywords": [
+    "sports",
+    "highlights",
+    "clipping",
+    "nba",
+    "nfl",
+    "soccer",
+    "tiktok",
+    "youtube shorts"
+  ],
+  "privacyPolicyUrl": "https://replaydesk.heistclips.com/privacy",
+  "repository": "https://github.com/2016judea/heistclips-plugins",
+  "supportUrl": "https://replaydesk.heistclips.com/support",
+  "documentationUrl": "https://replaydesk.heistclips.com/docs"
 }

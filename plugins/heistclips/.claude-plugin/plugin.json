@@ -3,8 +3,23 @@
   "displayName": "heistclips",
   "version": "1.0.0",
   "description": "Clip Twitch, Kick and YouTube streams into captioned TikToks, Shorts and Reels, post them, and pick the clipping campaign that actually pays at your size.",
-  "author": { "name": "heistclips", "email": "aidan@brickandmortar.dev" },
+  "author": {
+    "name": "heistclips",
+    "email": "aidan@brickandmortar.dev"
+  },
   "homepage": "https://heistclips.com",
   "license": "LicenseRef-All-Rights-Reserved",
-  "keywords": ["clipping", "twitch", "youtube shorts", "tiktok", "streams", "clips"]
+  "keywords": [
+    "clipping",
+    "twitch",
+    "youtube shorts",
+    "tiktok",
+    "streams",
+    "clips"
+  ],
+  "privacyPolicyUrl": "https://heistclips.com/privacy",
+  "repository": "https://github.com/2016judea/heistclips-plugins",
+  "supportUrl": "https://heistclips.com/requests",
+  "documentationUrl": "https://heistclips.com/connect",
+  "termsOfServiceUrl": "https://heistclips.com/terms"
 }

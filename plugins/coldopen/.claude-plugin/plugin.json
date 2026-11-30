@@ -3,8 +3,24 @@
   "displayName": "Cold Open",
   "version": "1.0.0",
   "description": "Find a movie or TV scene by description or quote in a trailer, clip or your own file, and cut it 9:16 on the film's own shots, with the letterbox bars gone. Montages too.",
-  "author": { "name": "Cold Open", "email": "aidan@brickandmortar.dev" },
+  "author": {
+    "name": "Cold Open",
+    "email": "aidan@brickandmortar.dev"
+  },
   "homepage": "https://coldopen.heistclips.com",
   "license": "LicenseRef-All-Rights-Reserved",
-  "keywords": ["movies", "tv", "trailers", "scenes", "clipping", "youtube shorts", "tiktok", "edits"]
+  "keywords": [
+    "movies",
+    "tv",
+    "trailers",
+    "scenes",
+    "clipping",
+    "youtube shorts",
+    "tiktok",
+    "edits"
+  ],
+  "privacyPolicyUrl": "https://coldopen.heistclips.com/privacy",
+  "repository": "https://github.com/2016judea/heistclips-plugins",
+  "supportUrl": "https://coldopen.heistclips.com/support",
+  "documentationUrl": "https://coldopen.heistclips.com/docs"
 }
