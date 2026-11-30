@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "heistclips": { "type": "http", "url": "https://heistclips.com/mcp" }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "heistclips",
+  "owner": { "name": "heistclips", "email": "aidan@brickandmortar.dev" },
+  "metadata": { "description": "Clipping plugins for Claude on the heistclips engine.", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "heistclips",
+      "description": "Clip streams into captioned TikToks, Shorts and Reels, post them, and pick the campaign that pays at your size.",
+      "version": "1.0.0",
+      "source": "./plugins/heistclips",
+      "category": "productivity",
+      "homepage": "https://heistclips.com"
+    }
+  ]
+}

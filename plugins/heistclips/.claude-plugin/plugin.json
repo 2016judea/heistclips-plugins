@@ -1,0 +1,10 @@
+{
+  "name": "heistclips",
+  "displayName": "heistclips",
+  "version": "1.0.0",
+  "description": "Clip Twitch, Kick and YouTube streams into captioned TikToks, Shorts and Reels, post them, and pick the clipping campaign that actually pays at your size.",
+  "author": { "name": "heistclips", "email": "aidan@brickandmortar.dev" },
+  "homepage": "https://heistclips.com",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "keywords": ["clipping", "twitch", "youtube shorts", "tiktok", "streams", "clips"]
+}
