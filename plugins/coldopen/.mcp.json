@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "coldopen": { "type": "http", "url": "https://coldopen.heistclips.com/mcp" }
+  }
+}

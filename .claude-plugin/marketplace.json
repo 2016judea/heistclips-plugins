@@ -24,6 +24,14 @@
       "source": "./plugins/replay-desk",
       "category": "productivity",
       "homepage": "https://replaydesk.heistclips.com"
+    },
+    {
+      "name": "coldopen",
+      "description": "Find a movie or TV scene by description or quote and cut it 9:16 on the film's own shots, letterbox bars gone; montages too.",
+      "version": "1.0.0",
+      "source": "./plugins/coldopen",
+      "category": "productivity",
+      "homepage": "https://coldopen.heistclips.com"
     }
   ]
 }
