@@ -32,6 +32,22 @@
       "source": "./plugins/coldopen",
       "category": "productivity",
       "homepage": "https://coldopen.heistclips.com"
+    },
+    {
+      "name": "soundbite",
+      "description": "Find the moments worth posting in any podcast episode and cut them into captioned 9:16 clips and audiograms.",
+      "version": "1.0.0",
+      "source": "./plugins/soundbite",
+      "category": "productivity",
+      "homepage": "https://soundbite.heistclips.com"
+    },
+    {
+      "name": "tightfive",
+      "description": "Find the jokes that got the biggest laughs in a stand-up set or comedy stream and cut them 9:16 from setup to laugh, never mid-bit.",
+      "version": "1.0.0",
+      "source": "./plugins/tightfive",
+      "category": "productivity",
+      "homepage": "https://tightfive.heistclips.com"
     }
   ]
 }

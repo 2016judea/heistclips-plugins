@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "soundbite": { "type": "http", "url": "https://soundbite.heistclips.com/mcp" }
+  }
+}

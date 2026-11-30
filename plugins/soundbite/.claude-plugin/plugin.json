@@ -1,0 +1,10 @@
+{
+  "name": "soundbite",
+  "displayName": "Soundbite",
+  "version": "1.0.0",
+  "description": "Find the moments worth posting in a podcast episode, from YouTube or RSS, and cut them into captioned 9:16 clips and audiograms for TikTok, Shorts and Reels.",
+  "author": { "name": "Soundbite", "email": "aidan@brickandmortar.dev" },
+  "homepage": "https://soundbite.heistclips.com",
+  "license": "LicenseRef-All-Rights-Reserved",
+  "keywords": ["podcast", "clips", "audiogram", "youtube shorts", "tiktok", "reels", "captions"]
+}

@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "tightfive": { "type": "http", "url": "https://tightfive.heistclips.com/mcp" }
+  }
+}

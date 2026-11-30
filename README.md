@@ -12,6 +12,8 @@ claude plugin install heistclips@heistclips
 | Plugin | What it does |
 |---|---|
 | [heistclips](plugins/heistclips) | Twitch, Kick and YouTube streams into captioned TikToks, Shorts and Reels, posted, with the campaign that pays at your size. |
+| [soundbite](plugins/soundbite) | The moments worth posting in any podcast episode, YouTube or RSS, cut into captioned 9:16 clips and audiograms. |
+| [tightfive](plugins/tightfive) | The jokes that got the biggest laughs in a stand-up set or comedy stream, cut 9:16 from setup to laugh, never mid-bit. |
 | [coldopen](plugins/coldopen) | Movie and TV scenes found by description or quote in a trailer, clip or file, cut 9:16 on the film's own shots, letterbox bars gone; montages too. |
 
 Each clipping vertical on the engine (podcasts, comedy, sports, film and TV) adds its own folder under `plugins/` and its own entry in `.claude-plugin/marketplace.json`.
