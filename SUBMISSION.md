@@ -77,6 +77,28 @@ What changed, so the 12/01 resubmit can say it:
   finds, supplies or licenses a film or an episode.
 - **Media download (heistclips, Cold Open, Replay Desk):** not changed; that is the appeal below.
 
+## Review 2026-12-01: v1.0.1 refused again; v1.0.2 fix
+
+Findings read off each plugin's review page on 2026-12-01 (v1.0.1, c9d2f7c), "Needs you":
+
+| Plugin | Blocking findings |
+|---|---|
+| heistclips | Runs script text returned by a server · Downloads a platform's media files |
+| Cold Open | Runs script text returned by a server |
+| Replay Desk | Flagged by the security scan: "Sends the user's data where it shouldn't go" (files sent somewhere the listing doesn't mention, or more than the job needs; "say so in the description too") and "Loads code or instructions from outside the plugin". Warning, not blocking: unrecognized field in plugin.json ×3 (the directory's own privacyPolicyUrl/supportUrl/documentationUrl). |
+| Tight Five | Runs script text returned by a server · Downloads a platform's media files |
+| Soundbite | Runs script text returned by a server |
+
+The policy's own carve-out (read 2026-12-01): an upload or download command written out in the plugin's own text is allowed where the server fills in only an address, a token or the name a download is saved under, each in single quotes; the plugin's text or the user names each file that is sent; the text names the folder for downloads and skips a name with a slash.
+
+v1.0.2 (skills only, no server change):
+- `scripts/local_steps_md.mjs` regenerates every clip skill's "Steps on the user's computer" from `heistclips/lib/localjobs.js`. Steps are data (a `job` plus `values`); every command runs in one named folder, `~/.cache/<brand>`; each value is checked in the plugin's text (`url` = the user's link, `upload_url` starts with the brand's own `/api/`, file names start with the brand prefix and carry no slash, `input` = a file this run saved or the path the user named, numbers only); uploads send only files this run saved, only to the brand's own host.
+- Cold Open's contact sheet downloads to `~/.cache/coldopen/co_sheet.jpg`, only from its own Blob store.
+- Every README says what leaves the computer; Replay Desk's description says so too.
+- "Never" sections rewritten as descriptive "Limits" (describe, don't instruct).
+
+Server change recommended, not made (another session owns the server): mirror the same folder and value checks in `heistclips/lib/localjobs.js` `toolJobsText` and the STEPS note, so the tool descriptions match the skill.
+
 ## Appeal text: "downloads a platform's media files" (ready to paste)
 
 Use only if v1.0.1 comes back with this finding alone. One appeal per version; a new commit voids it, so push

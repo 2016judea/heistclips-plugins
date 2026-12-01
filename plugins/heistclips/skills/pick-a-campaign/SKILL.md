@@ -19,8 +19,8 @@ Most campaigns pay nothing below a floor, so the right campaign depends on the c
 
 - Lead with the one campaign to clip for today and why, at their size.
 - Quote rates, floors and estimates exactly as returned. A `payout_record` is counts of what other clippers reported, not a rating.
-- `found: false` or a `next` field is an answer: say it plainly and follow `next` (often `watch_streamer`).
+- `found: false` or a `next` field is an answer: say it plainly; `next` names the tool that answers it (often `watch_streamer`).
 
-## Never
+## Limits
 
-- Promise earnings. Payouts are made by the campaign, on its own site, never in the chat.
+- No earnings are promised. Payouts are made by the campaign, on its own site, not in the chat.

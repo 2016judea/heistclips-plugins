@@ -10,3 +10,5 @@ For footage you have the right to use: your own video, a trailer or clip a studi
 - Commands: `/coldopen:clip-scene`, `/coldopen:montage`
 - Skill: `clip-a-scene`
 - Docs: https://coldopen.heistclips.com/docs · Support: aidan@brickandmortar.dev
+
+**What leaves your computer.** A video's subtitles and the seconds you chose to cut (from a YouTube link or a file you name) are uploaded only to Cold Open (coldopen.heistclips.com), to find the scene and render the clip. Nothing else on your computer is read or sent.

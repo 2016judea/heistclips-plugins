@@ -12,3 +12,5 @@ Find the jokes that got the biggest laughs in a stand-up set (YouTube) or comedy
 Install: `/plugin install tightfive --marketplace 2016judea/heistclips-plugins`
 
 Docs: https://tightfive.heistclips.com/docs · Privacy: https://tightfive.heistclips.com/privacy · Support: https://tightfive.heistclips.com/support
+
+**What leaves your computer.** On YouTube, a set's captions and the seconds you chose to cut are fetched on your own computer and uploaded only to Tight Five (tightfive.heistclips.com), to find the laughs and render the clip. Nothing else on your computer is read or sent.
