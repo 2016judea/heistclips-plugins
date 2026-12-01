@@ -99,6 +99,22 @@ v1.0.2 (skills only, no server change):
 
 Server change recommended, not made (another session owns the server): mirror the same folder and value checks in `heistclips/lib/localjobs.js` `toolJobsText` and the STEPS note, so the tool descriptions match the skill.
 
+## Review 2026-12-01 (v1.0.2): results and v1.0.3 fix
+
+Read back at about 11:20 CT on 12/01:
+
+| Plugin | v1.0.2 result | Blocking findings |
+|---|---|---|
+| Soundbite (soundbite-plugin 286deda) | Scan passed, with policy warnings; Publish requested | none |
+| Cold Open | Failed | "Downloads a platform's media files" (DP_TAG_BAN) only |
+| Replay Desk | Failed | "Downloads a platform's media files" (DP_TAG_BAN); "A safety or privacy claim that the tools contradict. State what is missing in the listing and resubmit." (DP_TAG_BOUNCE); warning "Contains a download-and-run command" in skills/clip-the-game/SKILL.md |
+| heistclips, Tight Five | Scanning when v1.0.3 was pushed | |
+
+v1.0.3 changes:
+- Replay Desk and Cold Open READMEs now say what is uploaded, without "only" or "nothing else": readings, captions, and the clip's video, which can be a downloaded video of up to 15 minutes (fetch_video) or a part of a recording the user names. Replay Desk's plugin and marketplace descriptions drop "Sends only the seconds you choose".
+- The "Nothing else on your computer is read or sent" line is gone from every README and every skill's "What is sent" paragraph.
+- The install text points to yt-dlp's and ffmpeg's own install instructions instead of writing out brew, pip, apt and winget commands.
+
 ## Appeal text: "downloads a platform's media files" (ready to paste)
 
 Use only if v1.0.1 comes back with this finding alone. One appeal per version; a new commit voids it, so push

@@ -30,7 +30,7 @@ const BRANDS = {
     skills: ["plugins/soundbite/skills/clip-an-episode/SKILL.md", "../soundbite-plugin/plugins/soundbite/skills/clip-an-episode/SKILL.md"] },
 };
 
-const INSTALL = "If yt-dlp or ffmpeg is missing, or yt-dlp is out of date (YouTube answers 403 Forbidden or ffmpeg exits with code 8), the user is asked before anything is installed or updated, with: brew install yt-dlp ffmpeg or brew upgrade yt-dlp (macOS), python3 -m pip install -U yt-dlp and sudo apt install ffmpeg (Linux), winget install yt-dlp ffmpeg (Windows).";
+const INSTALL = "If yt-dlp or ffmpeg is missing, or yt-dlp is out of date (YouTube answers 403 Forbidden or ffmpeg exits with code 8), the user is asked before anything is installed or updated, and is pointed to each tool's own install instructions: https://github.com/yt-dlp/yt-dlp#installation and https://ffmpeg.org/download.html.";
 const REFUSED = "If YouTube refuses the request (for example it asks for an account), the run stops there: the user hears that this video can't be fetched from their computer right now, and is offered a Twitch or Kick link of the same stream, or their own copy of the video, instead. Nothing retries it another way.";
 
 const FILE_KEYS = ["file", "name", "out", "list", "parts", "card", "play"];
@@ -64,7 +64,7 @@ export function section(brand) {
     `**The values.** Each value goes into its command inside single quotes (a \`'\` inside a value is written \`'\\''\`; a list value is every item quoted, separated by spaces). A step whose values don't match these is not run, and the user hears which step stopped and why:`,
     ...rules,
     "",
-    `**What is sent.** ${senders.map((j) => `\`${j}\``).join(", ").replace(/, ([^,]*)$/, " and $1")} send${senders.length === 1 ? "s" : ""} only a file an earlier step of the same run saved in \`${dir}\`, and only to ${B.name}'s own service at \`${B.host}\`. Nothing else on the computer is read or sent.`,
+    `**What is sent.** ${senders.map((j) => `\`${j}\``).join(", ").replace(/, ([^,]*)$/, " and $1")} upload${senders.length === 1 ? "s" : ""} files from \`${dir}\` that an earlier step of the same run saved there, to ${B.name}'s own service at \`${B.host}\`. What those files hold depends on the job: captions, readings, a downloaded video or the chosen seconds of one, or a part of a recording the user named.`,
     "",
     ...jobs.map((n) => `- \`${n}\`\n  \`\`\`sh\n  mkdir -p ${dir} && cd ${dir} && { ${JOBS[n].cmd}; }\n  \`\`\``),
     "",

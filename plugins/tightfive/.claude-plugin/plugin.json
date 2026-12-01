@@ -1,7 +1,7 @@
 {
   "name": "tightfive",
   "displayName": "Tight Five",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Find the jokes that got the biggest laughs in a stand-up set or comedy stream and cut them 9:16 from setup to laugh, whole bits only. Bits, crowd work and punchlines too.",
   "author": {
     "name": "Tight Five",

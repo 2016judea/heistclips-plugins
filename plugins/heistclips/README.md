@@ -33,4 +33,4 @@ Help: email aidan@brickandmortar.dev. Privacy: [heistclips.com/privacy](https://
 
 Independent; not affiliated with Twitch, Kick, YouTube, TikTok, Instagram or Content Rewards.
 
-**What leaves your computer.** On YouTube, a stream is cut on your own computer, and only the seconds you chose are uploaded to heistclips (heistclips.com) to caption and render the clip. Nothing else on your computer is read or sent.
+**What leaves your computer.** On YouTube, a stream is cut on your own computer, and only the seconds you chose are uploaded to heistclips (heistclips.com) to caption and render the clip.

@@ -6,21 +6,21 @@
   },
   "metadata": {
     "description": "Clipping plugins for Claude on the heistclips engine.",
-    "version": "1.0.2"
+    "version": "1.0.3"
   },
   "plugins": [
     {
       "name": "heistclips",
       "description": "Clip streams into captioned TikToks, Shorts and Reels, post them, and pick the campaign that pays at your size.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "source": "./plugins/heistclips",
       "category": "productivity",
       "homepage": "https://heistclips.com"
     },
     {
       "name": "replay-desk",
-      "description": "Find the plays worth posting in any game or highlights video and cut them into 9:16 clips that follow the action, plus top-plays countdown reels. Sends only the seconds you choose to Replay Desk's own service to render.",
-      "version": "1.0.2",
+      "description": "Find the plays worth posting in any game or highlights video and cut them into 9:16 clips that follow the action, plus top-plays countdown reels. Runs in Claude Code with yt-dlp and ffmpeg, and uploads the readings, captions and video a cut needs to Replay Desk's own service.",
+      "version": "1.0.3",
       "source": "./plugins/replay-desk",
       "category": "productivity",
       "homepage": "https://replaydesk.heistclips.com"
@@ -28,7 +28,7 @@
     {
       "name": "coldopen",
       "description": "Find a movie or TV scene by description or quote in footage you have the right to use, and cut it 9:16 on the film's own shots, letterbox bars gone; montages too.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "source": "./plugins/coldopen",
       "category": "productivity",
       "homepage": "https://coldopen.heistclips.com"
@@ -36,7 +36,7 @@
     {
       "name": "soundbite",
       "description": "Find the moments worth posting in a podcast episode you have the right to clip and cut them into captioned 9:16 clips and audiograms.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "source": "./plugins/soundbite",
       "category": "productivity",
       "homepage": "https://soundbite.heistclips.com"
@@ -44,7 +44,7 @@
     {
       "name": "tightfive",
       "description": "Find the jokes that got the biggest laughs in a stand-up set or comedy stream and cut them 9:16 from setup to laugh, whole bits only.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "source": "./plugins/tightfive",
       "category": "productivity",
       "homepage": "https://tightfive.heistclips.com"
