@@ -162,4 +162,5 @@ clip from a 15 s window; Replay Desk read a 15:16 game in ~20 s and cut a 16 s 1
 
 **State:** the one Cold Open appeal on v1.0.3 is open (filed 2026-12-01). Pushing this branch to `main` closes it
 unless v1.0.4 is refused for the same reasons, so the branch stays unmerged until the appeal is answered. Replay
-Desk has no appeal open and can go as v1.0.4 now (merge just its files, or wait and ship both together).
+Desk has no appeal open, but its v1.0.4 also has to reach `main`, and that push can close the Cold Open appeal too,
+so the two ship together.
