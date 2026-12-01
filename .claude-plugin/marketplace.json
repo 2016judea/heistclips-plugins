@@ -20,7 +20,7 @@
     {
       "name": "replay-desk",
       "description": "Find the plays worth posting in any game or highlights video and cut them into 9:16 clips that follow the action, plus top-plays countdown reels. Runs in Claude Code with yt-dlp and ffmpeg, and uploads the readings, captions and video a cut needs to Replay Desk's own service.",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "source": "./plugins/replay-desk",
       "category": "productivity",
       "homepage": "https://replaydesk.heistclips.com"
@@ -28,7 +28,7 @@
     {
       "name": "coldopen",
       "description": "Find a movie or TV scene by description or quote in footage you have the right to use, and cut it 9:16 on the film's own shots, letterbox bars gone; montages too.",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "source": "./plugins/coldopen",
       "category": "productivity",
       "homepage": "https://coldopen.heistclips.com"

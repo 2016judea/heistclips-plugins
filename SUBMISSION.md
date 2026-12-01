@@ -139,3 +139,27 @@ nothing to this repo after appealing. Paste the shared text, then that plugin's 
   or reads the user's own file, reads its shot changes once, and every cut after that reuses the upload for 72 hours."
 - **Replay Desk:** "To find plays it sends only numbers (loudness every half second and shot-change times), never
   media. To cut, it fetches only the seconds the user chose, or for a countdown reel only the chosen plays."
+
+## Review 2026-12-01 (v1.0.3): Cold Open and Replay Desk refused; v1.0.4 narrows them (branch `v1.0.4-narrow`)
+
+Both v1.0.3 reviews (commit bef7847) kept one finding: "Downloads a platform's media files… return only text, or
+narrow the product so media download is not its main purpose." Soundbite passed with only `fetch_captions`,
+`send_captions`, `fetch_window`, `upload_parts` and `remove`, so v1.0.4 brings both down to that shape. Server
+side shipped first (heistclips 9a8e568, live 2026-12-01):
+
+- **No whole-media fetch.** `fetch_video`, `fetch_audio` and `fetch_tiny` are gone from the engine's JOBS.
+- **YouTube readings come straight off the stream.** `read_frames_url`, `read_loudness_url` and `read_shots_url`
+  pipe `yt-dlp -o -` into ffmpeg and save only a numbers file. No video file is written.
+- **Cold Open cuts fetch one window.** `fetch_window_exact`: the cut's own stretch, 4 minutes at most. The index
+  for a YouTube link is built from readings (shot list, no contact sheet); the picture box is measured on the window.
+- **Replay Desk drops Instagram and TikTok.** Those links answer `not_supported`; YouTube cuts use `fetch_window`.
+- **Skill text back on Soundbite's passed wording.** "What is sent" and the install line in
+  `scripts/local_steps_md.mjs` were reverted to the form Soundbite passed with. READMEs' "What leaves your computer"
+  follow Soundbite's README.
+
+Live E2E 2026-12-01 (x-hc-test): Cold Open read a 9:56 YouTube video in ~19 s (125 shots), cut a 13.8 s 1080×1920
+clip from a 15 s window; Replay Desk read a 15:16 game in ~20 s and cut a 16 s 1080×1920 clip from its window.
+
+**State:** the one Cold Open appeal on v1.0.3 is open (filed 2026-12-01). Pushing this branch to `main` closes it
+unless v1.0.4 is refused for the same reasons, so the branch stays unmerged until the appeal is answered. Replay
+Desk has no appeal open and can go as v1.0.4 now (merge just its files, or wait and ship both together).

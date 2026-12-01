@@ -1,7 +1,7 @@
 {
   "name": "replay-desk",
   "displayName": "Replay Desk",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Find the dunks, goals, touchdowns and saves in any game or highlights video and cut them into 9:16 clips whose frame follows the play, plus top-plays countdown reels. Runs in Claude Code with yt-dlp and ffmpeg, and uploads the readings, captions and video a cut needs to Replay Desk's own service.",
   "author": {
     "name": "Replay Desk",

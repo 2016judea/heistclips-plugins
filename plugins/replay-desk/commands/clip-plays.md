@@ -1,6 +1,6 @@
 ---
 description: Find the plays in a game or highlights video and cut the ones worth posting into 9:16 clips.
-argument-hint: "<YouTube, Twitch, Kick, Instagram or TikTok link, a team, or a recording's path>"
+argument-hint: "<YouTube, Twitch or Kick link, a team, or a recording's path>"
 ---
 
 Use the clip-the-game skill on: $ARGUMENTS
